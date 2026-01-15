@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# AWS CLI zip
+awscliv2.zip
+
+# Logs
+*.log
+
+# OS
+.DS_Store
